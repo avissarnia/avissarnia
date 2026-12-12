@@ -1,7 +1,6 @@
 ## Hi, I'm Avissa
 
-Maths and Computer Science student at the University of Bristol (graduating 2027), interested in applied AI and financial technology.
-
+Maths and Computer Science student at the University of Bristol (graduating 2027).
 - Currently building a quantitative portfolio optimisation and risk analytics platform (Python, Streamlit).
 - Software development intern at Maxbet, Istanbul (2026): machine learning forecasting for ATM cash management.
 - Co-founder of AuRa, an AI-powered beauty-tech start-up.
